@@ -1,0 +1,26 @@
+
+<p style="color: green"><%= notice %></p>
+
+<div class="show-container">
+
+  <h1>Detalle de Persona</h1>
+
+  <div class="persona-card">
+    <%= render @persona %>
+
+    <p><strong>Edad:</strong> <%= @persona.edad %> años</p>
+  </div>
+
+  <div class="actions">
+
+    <%= link_to "Editar", edit_persona_path(@persona), class: "btn" %>
+
+    <%= link_to "Volver", personas_path, class: "btn" %>
+
+    <%= button_to "Eliminar", @persona, method: :delete,
+          class: "btn btn-danger"
+           %>
+
+  </div>
+
+</div>

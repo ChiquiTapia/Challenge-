@@ -1,0 +1,31 @@
+
+
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Personas" %>
+
+<h1>Lista de Personas</h1>
+
+<p class="promedio">
+  Promedio de edad: <%= @promedio_edad.to_i == @promedio_edad ? @promedio_edad.to_i : @promedio_edad %> años
+</p>
+
+<div class="lista-personas">
+  <% @personas.each do |persona| %>
+    <div class="persona-card">
+
+      <h3><%= persona.nombre %> <%= persona.apellido %></h3>
+
+      <p><strong>DNI:</strong> <%= persona.dni %></p>
+      <p><strong>Fecha:</strong> <%= persona.fecha_nacimiento %></p>
+      <p><strong>Edad:</strong> <%= persona.edad %> años</p>
+
+      <%= link_to "Ver detalle", persona, class: "btn" %>
+
+    </div>
+  <% end %>
+</div>
+
+<br>
+
+<%= link_to "Nueva persona", new_persona_path, class: "btn" %>

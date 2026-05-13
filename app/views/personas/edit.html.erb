@@ -1,0 +1,14 @@
+<% content_for :title, "Editing persona" %>
+
+<h1>Editar Persona</h1>
+
+<%= render "form", persona: @persona %>
+
+<br>
+
+
+<div class="actions">
+  <%= link_to "Mostrar a #{@persona.nombre}", @persona, class: "btn btn-show" %>
+  <%= link_to "Volver", personas_path, class: "btn btn-back" %>
+</div>
+

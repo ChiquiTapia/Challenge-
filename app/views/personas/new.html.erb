@@ -1,0 +1,11 @@
+
+<% content_for :title, "Crear Persona" %>
+
+<div class="form-container">
+  <h1>Crear Persona</h1>
+
+  <%= render "form", persona: @persona %>
+
+  <%= link_to "Volver", personas_path, class: "link-back" %>
+</div>
+
